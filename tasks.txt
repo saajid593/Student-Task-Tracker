@@ -1,0 +1,13 @@
+STUDENT TASK TRACKER
+--------------------
+
+1. Complete assignment - Pending
+2. Prepare for examination - Completed
+3. Read programming notes - Pending
+4. Practise Git commands - Completed
+5. Review class notes - Pending
+6. Complete project work - Pending
+
+Total Tasks: 6
+Completed: 2
+Pending: 4
